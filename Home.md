@@ -1,8 +1,8 @@
 Welcome to the Naceous wiki!
 # Heading 1
-Here is my text
-| col1 | col2 | col3 |
-...| ...| ...| 
+I will be coming to Canada soonest insha Allah
 
 ## Heading 2
-### Heading 3
+| col1 | col2 | col3 | col4 |
+--- | --- | --- | --- | 
+| 1 | 2 | 3 | 4 |
